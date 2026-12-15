@@ -1,0 +1,1 @@
+function e(e){return e.getFullYear()+(e.getMonth()===0&&e.getDate()<=7?0:1)}function t(e){if(e.getMonth()!==11)return null;let t=new Date(e.getFullYear()+1,0,1),n=Math.ceil((t.getTime()-e.getTime())/1e3);return{days:Math.floor(n/86400),time:[Math.floor(n/3600)%24,Math.floor(n/60)%60,n%60].map(e=>String(e).padStart(2,`0`)).join(`:`)}}export{t as n,e as t};
